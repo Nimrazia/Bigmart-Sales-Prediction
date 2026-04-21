@@ -34,7 +34,4 @@ Retailers often struggle with stock-outs or overstocking due to unpredictable cu
 
 ---
 
-## ⚙️ How to Run
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/BigMart-Sales-Prediction.git](https://github.com/YOUR_USERNAME/BigMart-Sales-Prediction.git)
+
